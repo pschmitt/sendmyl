@@ -5,7 +5,7 @@
 
 # sendmyl
 
-[![PyPI](https://img.shields.io/pypi/v/sendmyl)](https://pypi.org/project/sendmyl/)
+[![PyPI](https://img.shields.io/pypi/v/sendmyl)](https://pypi.org/project/sendmyl/) [![circus](https://build.brkn.lol/badge/sendmyl.svg)](https://build.brkn.lol/badge/sendmyl)
 [![PyPI - Downloads](https://img.shields.io/pypi/dm/sendmyl)](https://pypi.org/project/sendmyl/)
 [![PyPI - License](https://img.shields.io/pypi/l/sendmyl)](https://pypi.org/project/sendmyl/)
 [![Python Lint](https://github.com/pschmitt/sendmyl/workflows/Python%20Lint/badge.svg)](https://github.com/pschmitt/sendmyl/actions?query=workflow%3A%22Python+Lint%22)
